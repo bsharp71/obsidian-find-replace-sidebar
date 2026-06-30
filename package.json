@@ -1,0 +1,20 @@
+{
+	"name": "find-replace-preserve-case",
+	"version": "1.0.0",
+	"description": "Find and replace in the current note with match case, whole word, regex, and preserve-case options.",
+	"main": "main.js",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "node esbuild.config.mjs production"
+	},
+	"license": "MIT",
+	"devDependencies": {
+		"@codemirror/state": "^6.0.0",
+		"@codemirror/view": "^6.0.0",
+		"@types/node": "^20.0.0",
+		"builtin-modules": "^3.3.0",
+		"esbuild": "^0.20.0",
+		"obsidian": "latest",
+		"typescript": "^5.4.0"
+	}
+}
