@@ -1,0 +1,10 @@
+{
+	"id": "obsidian-find-replace-sidebar",
+	"name": "Find & Replace Sidebar",
+	"version": "0.2.1",
+	"minAppVersion": "1.4.0",
+	"description": "Find and replace in the current note with match case, whole word, regex, and preserve-case options.",
+	"author": "Brad Sharp",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}

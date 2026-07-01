@@ -1,2 +1,5 @@
 node_modules/  
 .env
+
+# Don't track the build artifact.  After build, copy it to the releases folder.
+main.js
